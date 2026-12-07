@@ -1,0 +1,2 @@
+- LiveSync keeps backing up while removals wait.
+- Fixes repeated "finished with issues" on exFAT drives.
