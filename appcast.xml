@@ -4,16 +4,16 @@
     <title>Braid</title>
     <link>https://github.com/tonytrangit/braid</link>
     <item>
-      <title>Braid 0.0.19</title>
-      <pubDate>Mon, 07 Dec 2026 16:37:11 +0000</pubDate>
-      <sparkle:version>49</sparkle:version>
-      <sparkle:shortVersionString>0.0.19</sparkle:shortVersionString>
+      <title>Braid 0.0.20</title>
+      <pubDate>Tue, 08 Dec 2026 20:44:19 +0000</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>0.0.20</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <!-- Every update matters: it can't be skipped. Builds 13 (0.0.12) and later hide Skip This Version
            themselves and show Remind Me Later; older builds can't, so for them the update is marked important. -->
       <sparkle:criticalUpdate sparkle:version="13"></sparkle:criticalUpdate>
-      <description><![CDATA[<ul><li>Renames stay renames while removals wait.</li><li>Waits for Capture One batch renames to finish.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/tonytrangit/braid/main/downloads/Braid-0.0.19.zip" sparkle:edSignature="84TNiYd7dXjeR2cpUgaQbXHqskNgHyN0BhmMbXTO+rDWJBEgd9DaNjUu2dLCi5d7BS6MWJ4pQFTq9EPrf0isCQ==" length="12238855" type="application/octet-stream"/>
+      <description><![CDATA[<ul><li>Plainer, calmer results.</li><li>Fewer delete questions for small changes.</li><li>Dock drives show "Safe to unplug".</li><li>Closed galleries tidy themselves away.</li><li>Final picks saved as a copy.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/tonytrangit/braid/main/downloads/Braid-0.0.20.zip" sparkle:edSignature="fBuXnawPYSqunvYtlSzW3W/9C11sKYBv/JzEob/kskOqEwo2tub0v7QTcq92ea9UMNFoGqIbRps+414nJd44DQ==" length="12388325" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>

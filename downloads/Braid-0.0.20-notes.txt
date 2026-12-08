@@ -1,0 +1,5 @@
+- Plainer, calmer results.
+- Fewer delete questions for small changes.
+- Dock drives show "Safe to unplug".
+- Closed galleries tidy themselves away.
+- Final picks saved as a copy.
