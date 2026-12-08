@@ -1,0 +1,2 @@
+- Renames stay renames while removals wait.
+- Waits for Capture One batch renames to finish.

@@ -4,16 +4,16 @@
     <title>Braid</title>
     <link>https://github.com/tonytrangit/braid</link>
     <item>
-      <title>Braid 0.0.18</title>
-      <pubDate>Mon, 07 Dec 2026 14:02:38 +0000</pubDate>
-      <sparkle:version>48</sparkle:version>
-      <sparkle:shortVersionString>0.0.18</sparkle:shortVersionString>
+      <title>Braid 0.0.19</title>
+      <pubDate>Mon, 07 Dec 2026 16:37:11 +0000</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>0.0.19</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <!-- Every update matters: it can't be skipped. Builds 13 (0.0.12) and later hide Skip This Version
            themselves and show Remind Me Later; older builds can't, so for them the update is marked important. -->
       <sparkle:criticalUpdate sparkle:version="13"></sparkle:criticalUpdate>
-      <description><![CDATA[<ul><li>LiveSync keeps backing up while removals wait.</li><li>Fixes repeated "finished with issues" on exFAT drives.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/tonytrangit/braid/main/downloads/Braid-0.0.18.zip" sparkle:edSignature="LmDcHMmg5XdvUNgfWYHo++3KBCe8xMHlVLb52ZAsQ3AzMqpm3IQLVJZqg3xH7hBS87Hx6EHbt3gL4uXx9Ul0CA==" length="12230169" type="application/octet-stream"/>
+      <description><![CDATA[<ul><li>Renames stay renames while removals wait.</li><li>Waits for Capture One batch renames to finish.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/tonytrangit/braid/main/downloads/Braid-0.0.19.zip" sparkle:edSignature="84TNiYd7dXjeR2cpUgaQbXHqskNgHyN0BhmMbXTO+rDWJBEgd9DaNjUu2dLCi5d7BS6MWJ4pQFTq9EPrf0isCQ==" length="12238855" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
