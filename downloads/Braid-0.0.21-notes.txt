@@ -1,0 +1,6 @@
+- Online galleries follow Capture One live, without exporting.
+- Back up several shoots at once.
+- Much faster card import.
+- Check Card before you format.
+- Safer removals and clearer results.
+- Fixes and polish.
